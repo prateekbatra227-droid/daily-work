@@ -19,3 +19,4 @@ say something useful when I read it back later.
 | --- | --- |
 | `README.md` | What this repo is and how it is organised |
 | `notes.md` | Dated notes from daily work |
+| `snippets/` | Small reusable code snippets, e.g. a WhatsApp link builder |
