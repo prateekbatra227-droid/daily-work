@@ -19,4 +19,9 @@ say something useful when I read it back later.
 | --- | --- |
 | `README.md` | What this repo is and how it is organised |
 | `notes.md` | Dated notes from daily work |
-| `snippets/` | Small reusable code snippets, e.g. a WhatsApp link builder |
+| `snippets/` | Small reusable code snippets |
+
+## Snippets
+
+- `snippets/whatsapp-link.js` — tap-to-chat WhatsApp link with a pre-filled message
+- `snippets/upi-link.js` — UPI payment link with the amount filled in
