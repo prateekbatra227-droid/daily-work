@@ -25,3 +25,4 @@ say something useful when I read it back later.
 
 - `snippets/whatsapp-link.js` — tap-to-chat WhatsApp link with a pre-filled message
 - `snippets/upi-link.js` — UPI payment link with the amount filled in
+- `snippets/indian-mobile.js` — clean and validate an Indian mobile number from a form
