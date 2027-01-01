@@ -27,3 +27,4 @@ say something useful when I read it back later.
 - `snippets/upi-link.js` — UPI payment link with the amount filled in
 - `snippets/indian-mobile.js` — clean and validate an Indian mobile number from a form
 - `snippets/pincode.js` — validate an Indian PIN code from a form
+- `snippets/format-inr.js` — format a rupee amount with Indian lakh/crore commas
