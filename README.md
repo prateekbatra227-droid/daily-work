@@ -28,3 +28,4 @@ say something useful when I read it back later.
 - `snippets/indian-mobile.js` — clean and validate an Indian mobile number from a form
 - `snippets/pincode.js` — validate an Indian PIN code from a form
 - `snippets/format-inr.js` — format a rupee amount with Indian lakh/crore commas
+- `snippets/upi-id.js` — clean and check the format of a UPI ID from a form
